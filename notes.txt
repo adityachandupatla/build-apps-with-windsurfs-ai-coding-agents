@@ -1,0 +1,28 @@
+
+Windsurf
+
+	Fork of VSCode. Some tools it has access to include:
+
+	- grep
+	- Embedding search
+	- Edit file
+	- Suggest terminal command
+
+	The tools can be categorized into:
+
+		- Search & Discovery (simple string searches, and complex web search and all the way to MCP embedding search)
+	
+		- Change State (i.e. make edit or add file)
+	
+		- Verification (run terminal commands)
+
+	The coding agent must be able to access open files, tabs, and infer user intent
+
+	It should be able to leverage Git's history and become aware of remote repository
+
+RAG for coding agents
+
+	We take different pieces of code from our codebase and use an LLM to ask "how relevant is this piece of code to user's prompt?" We do this in parallel! It is compute intensive, but the results would be breathtaking!
+
+	We then rank all the pieces of code based on how similar it is to user's prompt and retrieve the top K as our context. This process is also called Riptide.
+
